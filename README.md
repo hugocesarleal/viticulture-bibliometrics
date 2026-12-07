@@ -108,4 +108,4 @@ The code is released under the MIT License.
 - [Grape Frame Extractor](https://doi.org/10.5281/zenodo.20874000): extraction of frames from the vineyard videos.
 - [Grape Dataset Deduplication](https://doi.org/10.5281/zenodo.20874787): removal of redundant images by perceptual hashing.
 - [Grape Segmentation Training](https://doi.org/10.5281/zenodo.23842354): training and evaluation of the YOLO segmentation models.
-- [Seed Variance and Power Analysis](https://github.com/hugocesarleal/seed-variance-power-analysis): chi-square test and power analysis of the random seed variability of the segmentation model.
+- [Seed Variance and Power Analysis](https://doi.org/10.5281/zenodo.24945862): chi-square test and power analysis of the random seed variability of the segmentation model.
